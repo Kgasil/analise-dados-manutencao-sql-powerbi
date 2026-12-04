@@ -1,3 +1,7 @@
+<!-- kg-portfolio-cover-v2 -->
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#maintenance"><img src="assets/portfolio-cover-v2.svg" width="900" alt="Indicadores de manutenção — Maintenance analytics"></a></p>
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#maintenance">Estudo de caso / Case study</a> · <a href="https://kgasil.github.io/portfolio/lab.html#dashboard">Demo ilustrativa / Illustrative demo</a> · <a href="https://github.com/Kgasil">Perfil / Profile</a></p>
+
 # Análise de Indicadores Operacionais e Manutenção (SQL & BI)
 
 <!-- kg-personal-portfolio-v1 -->
