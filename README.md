@@ -16,6 +16,19 @@ Projeto demonstrativo focado em **Engenharia de Produção, Confiabilidade Opera
 > 🌐 *English version available below:* [Jump to English Version](#english-version)
 ---
 
+## Case principal — pipeline integrado (2026-12-08)
+
+**Python → qualidade dos dados → SQLite → modelo dimensional → CSVs para BI.**
+
+```bash
+python pipeline_manutencao.py
+python -m unittest -v test_pipeline
+```
+
+A base sintética reproduzível contém 1.262 entradas brutas, 1.200 ordens válidas, 60 duplicatas e 2 rejeições, 48 ativos e 365 datas. Exporta dimensões, fato, agregados mensais e auditoria. Testes locais Python: 2/2 passaram, incluindo integridade referencial, conciliação de contagens, custos e horas, determinismo byte a byte. [Guia de modelagem Power BI e DAX](docs/POWER_BI.md). Sem arquivo PBIX ou execução DAX comprovada. Os exemplos antigos abaixo permanecem para estudo.
+
+**English:** New integrated synthetic ETL and SQLite analytics pipeline with 1,200 valid orders, 48 assets, calendar dimension, quality audit and BI-ready CSVs. Two local tests passed. Power BI modeling guide included; PBIX and desktop validation pending.
+
 ## 🎯 Contexto e Problema
 
 Sem o registro estruturado de ordens de serviço e histórico de falhas, equipes operacionais atuam apenas de forma reativa, dificultando a identificação de equipamentos gargalo e o direcionamento de manutenções preventivas.
