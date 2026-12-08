@@ -2,7 +2,7 @@
 -- Projeto: Análise de Indicadores de Manutenção & Confiabilidade (KPIs)
 -- Autor: Kaio Gabriel da Silva
 -- Descrição: Estruturação de base operacional, carga de dados fictícios e
---            queries analíticas para cálculo de Downtime, MTTR, MTBF e 5W2H.
+--            queries analíticas para Downtime, proxy de MTTR e 5W2H; MTBF não calculado.
 -- ============================================================================
 
 -- 1. Criação das Tabelas
